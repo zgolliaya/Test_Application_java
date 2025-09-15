@@ -1,0 +1,5 @@
+pages\FormulairePage.class
+Utils\ConfigReader.class
+runners\TestRunner.class
+stepdefinitions\Formulaire.class
+stepdefinitions\hooks.class
