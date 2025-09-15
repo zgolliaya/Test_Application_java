@@ -25,7 +25,7 @@ public class hooks {
     public void setUp() {
         System.setProperty("webdriver.gecko.driver", "C:\\Automation\\Driver\\geckodriver.exe");
 
-        // Configuration de Firefox pour réduire les logs
+      
         FirefoxOptions options = new FirefoxOptions();
         options.setLogLevel(FirefoxDriverLogLevel.FATAL);
 
@@ -36,12 +36,12 @@ public class hooks {
         //baseUrl = config.getProperty("base_URL"); // ex: https://demoqa.com
     }
 
-    // Méthode pour ouvrir une page spécifique
+
     public void openPage(String pagePath) {
         driver.get(baseUrl + pagePath);
     }
 
-    // Getter pour le driver si besoin dans d'autres classes
+
     public static WebDriver getDriver() {
         return driver;
     }
@@ -65,7 +65,7 @@ public class hooks {
         }
     }
 
-    // Quitter le driver à la fin du test
+   
     public static void quitDriver() {
         if (driver != null) {
             driver.quit();
